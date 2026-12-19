@@ -1,0 +1,6 @@
+{
+  "name": "Realto",
+  "description": "Discover distinctive homes to buy, rent, or sell across Florida, New York City, San Francisco, and California with interactive neighborhood search and private advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

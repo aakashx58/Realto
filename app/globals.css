@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+  --font-display: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-canvas: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-surface-warm: #F4F1EC;
+  --color-ink: #1A1816;
+  --color-ink-secondary: #57534E;
+  --color-ink-muted: #78716C;
+  --color-accent: #F59E0B;
+  --color-accent-dark: #D97706;
+  --color-hairline: rgba(26, 24, 22, 0.09);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF9F6;
+  color: #1A1816;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF9F6;
+  color: #1A1816;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.realto-wordmark-mask {
+  background-image: linear-gradient(
+      180deg,
+      rgba(26, 24, 22, 0.42) 0%,
+      rgba(130, 82, 34, 0.35) 55%,
+      rgba(26, 24, 22, 0.72) 100%
+    ),
+    url("/images/hero_limestone_villa_1797697882534.jpg");
+  background-size: cover;
+  background-position: center 48%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Progressive faded blur header backdrop */
+.header-fade-blur {
+  background: linear-gradient(
+    to bottom,
+    rgba(250, 249, 246, 0.9) 0%,
+    rgba(250, 249, 246, 0.62) 48%,
+    rgba(250, 249, 246, 0.18) 78%,
+    rgba(250, 249, 246, 0) 100%
+  );
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.92) 44%,
+    rgba(0, 0, 0, 0.32) 76%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.92) 44%,
+    rgba(0, 0, 0, 0.32) 76%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+/* Refined architectural scrollbar (Firefox + WebKit) */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(26, 24, 22, 0.24) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(26, 24, 22, 0.22);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(26, 24, 22, 0.44);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background-color: rgba(217, 119, 6, 0.72);
+}
