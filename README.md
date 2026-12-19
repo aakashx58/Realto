@@ -2,6 +2,8 @@
 
 An editorial real estate landing page built with **Next.js 15 (App Router)**, **React 19**, **Tailwind CSS v4**, and **Motion**.
 
+<img width="2608" height="1496" alt="Macbook-Air-localhost (9)" src="https://github.com/user-attachments/assets/7cd78f09-ba2b-47f3-91f8-1f2d43e5ed53" />
+
 ## Features
 
 - **Hero & Live Property Search** — Full-bleed Mediterranean limestone villa header with a floating filter bar for category (`Buy` / `Rent`), region, property type, and budget.
